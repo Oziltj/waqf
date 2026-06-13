@@ -1,5 +1,11 @@
 node_modules
 dist
 .DS_Store
-.vercel
+.DS_Store?
+.playwright-mcp
+.gitignore.save
 .env
+.env*
+.vercel
+release
+docs/screenshots

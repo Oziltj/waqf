@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <rect width="1400" height="900" fill="#0B1F33"/>
+  <path d="M0 0H1400V900H0V0Z" fill="url(#sky)"/>
+  <circle cx="1110" cy="180" r="260" fill="#0066B3" opacity=".45"/>
+  <circle cx="310" cy="670" r="320" fill="#EE2F53" opacity=".28"/>
+  <path d="M-80 795C118 668 263 624 427 654C577 681 675 781 831 786C999 792 1164 696 1480 452V900H-80V795Z" fill="#EDF2FE" opacity=".3"/>
+  <path d="M238 545C313 468 404 431 510 433C581 434 648 458 714 504C737 520 742 552 726 575C711 598 680 604 657 588C607 553 558 536 508 535C431 534 363 562 307 619L235 693C215 714 182 714 162 694C142 674 142 642 162 622L238 545Z" fill="#FFFFFF" opacity=".92"/>
+  <path d="M914 531C846 473 766 442 675 440C609 439 545 458 483 497C459 513 452 544 467 568C483 592 515 599 538 584C583 556 628 542 673 543C740 544 798 567 847 609L926 677C948 696 980 693 999 671C1018 649 1015 616 993 598L914 531Z" fill="#FFFFFF" opacity=".78"/>
+  <path d="M585 282C621 230 690 217 742 253C794 288 807 358 771 409L683 536L497 409L585 282Z" fill="#EE2F53"/>
+  <path d="M683 536L869 409L781 282C745 230 676 217 624 253C572 288 559 358 595 409L683 536Z" fill="#0066B3"/>
+  <path d="M683 536L595 409C559 358 572 288 624 253C645 239 668 232 691 233C714 232 737 239 758 253C810 288 823 358 787 409L683 536Z" fill="#FFFFFF" opacity=".2"/>
+  <path d="M188 187C276 122 382 95 487 113C542 122 594 143 640 173" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".22"/>
+  <path d="M922 229C1011 196 1112 204 1194 252" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".18"/>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1400" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0066B3"/>
+      <stop offset=".56" stop-color="#0B1F33"/>
+      <stop offset="1" stop-color="#071522"/>
+    </linearGradient>
+  </defs>
+</svg>

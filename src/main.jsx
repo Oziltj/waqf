@@ -62,6 +62,11 @@ const copy = {
       "Ҳар лоиҳа бо мақсад, пешрафт ва ҳисоботи равшан пеш бурда мешавад.",
     howTitle: "Саҳми шумо чӣ гуна кор мекунад",
     whyTitle: "Чаро ин фонд",
+    financeKicker: "Идоракунии молия",
+    financeTitle: "Ҳисобҳо ва молияи худро аз ҳар ҷо идора кунед",
+    financeText:
+      "Назорати маблағҳо, ҳисобҳо ва ҳаракати молиявӣ дар як фазои равшан барои корбарони муосир.",
+    financeCta: "Оғоз кардан",
     testimonialsTitle: "Овозҳои эътимод",
     faqTitle: "Саволҳои маъмул",
     finalTitle: "Саҳми шумо метавонад ба наслҳо фоида расонад",
@@ -96,6 +101,11 @@ const copy = {
       "Каждый проект ведется с понятной целью, прогрессом и прозрачной отчетностью.",
     howTitle: "Как работает ваш вклад",
     whyTitle: "Почему выбирают наш фонд",
+    financeKicker: "Управление финансами",
+    financeTitle: "Управляйте финансами и счетами в любом месте",
+    financeText:
+      "Контролируйте средства, счета и финансовые операции в одном удобном пространстве для современных пользователей.",
+    financeCta: "Попробовать",
     testimonialsTitle: "Истории доверия",
     faqTitle: "Частые вопросы",
     finalTitle: "Ваш вклад может приносить пользу поколениям",
@@ -130,6 +140,11 @@ const copy = {
       "Each project is managed with a clear target, visible progress, and transparent reporting.",
     howTitle: "How your contribution works",
     whyTitle: "Why choose our foundation",
+    financeKicker: "Financial control",
+    financeTitle: "Manage your finances and accounts anywhere",
+    financeText:
+      "Keep funds, accounts, and daily financial activity under control in one clear workspace built for modern users.",
+    financeCta: "Get started",
     testimonialsTitle: "Voices of trust",
     faqTitle: "Frequently asked questions",
     finalTitle: "Your Contribution Can Benefit Generations",
@@ -164,6 +179,11 @@ const copy = {
       "Har bir loyiha aniq maqsad, ko'rinadigan progress va shaffof hisobot bilan boshqariladi.",
     howTitle: "Hissangiz qanday ishlaydi",
     whyTitle: "Nega bizning fond",
+    financeKicker: "Moliya boshqaruvi",
+    financeTitle: "Moliyangiz va hisoblaringizni istalgan joyda boshqaring",
+    financeText:
+      "Mablag'lar, hisoblar va moliyaviy harakatlarni zamonaviy foydalanuvchilar uchun qulay yagona muhitda nazorat qiling.",
+    financeCta: "Boshlash",
     testimonialsTitle: "Ishonch hikoyalari",
     faqTitle: "Ko'p so'raladigan savollar",
     finalTitle: "Hissangiz avlodlarga foyda keltirishi mumkin",
@@ -198,6 +218,11 @@ const copy = {
       "يدار كل مشروع بهدف واضح وتقدم مرئي وتقارير شفافة.",
     howTitle: "كيف تعمل مساهمتك",
     whyTitle: "لماذا تختار مؤسستنا",
+    financeKicker: "إدارة مالية",
+    financeTitle: "أدر أموالك وحساباتك من أي مكان",
+    financeText:
+      "تابع الأموال والحسابات والحركة المالية اليومية في مساحة واضحة تناسب المستخدمين العصريين.",
+    financeCta: "ابدأ الآن",
     testimonialsTitle: "أصوات الثقة",
     faqTitle: "الأسئلة الشائعة",
     finalTitle: "يمكن لمساهمتك أن تنفع أجيالا",
@@ -232,6 +257,11 @@ const copy = {
       "هر پروژه با هدف روشن، پیشرفت قابل مشاهده و گزارش دهی شفاف مدیریت می شود.",
     howTitle: "مشارکت شما چگونه کار می کند",
     whyTitle: "چرا بنیاد ما",
+    financeKicker: "مدیریت مالی",
+    financeTitle: "امور مالی و حساب های خود را از هرجا مدیریت کنید",
+    financeText:
+      "وجوه، حساب ها و فعالیت مالی روزانه را در یک فضای روشن و مناسب کاربران مدرن کنترل کنید.",
+    financeCta: "شروع کنید",
     testimonialsTitle: "روایت های اعتماد",
     faqTitle: "پرسش های متداول",
     finalTitle: "مشارکت شما می تواند به نسل ها سود برساند",
@@ -252,7 +282,7 @@ const localizedData = {
       ["Назорати мустақил", "Санҷиши мунтазам"],
     ],
     stats: [
-      ["Маблағҳои ҷамъшуда", 1280000, "$"],
+      ["Маблағҳои ҷамъшуда", 1280000, "", "TJS"],
       ["Лоиҳаҳои фаъол", 3, ""],
       ["Бенефитсиарҳо", 18400, ""],
       ["Барномаҳои таълимӣ", 12, ""],
@@ -267,9 +297,9 @@ const localizedData = {
       sourceLabel: "Ҷараёни бонк",
     },
     projects: [
-      ["Сохтмони мактабҳо", "Синфхонаҳои бехатар ва муҳити омӯзиши муосир.", "Ҷамъ шуд", "Ҳадаф", 68, "$340K", "$500K"],
-      ["Беморхонаҳо", "Дастгирии таҷҳизот ва хизматрасонии аввалияи тиббӣ.", "Ҷамъ шуд", "Ҳадаф", 54, "$270K", "$500K"],
-      ["Ворид намудани об", "Чоҳҳо, системаҳои обрасонӣ ва нигоҳдории доимӣ.", "Ҷамъ шуд", "Ҳадаф", 76, "$190K", "$250K"],
+      ["Сохтмони мактабҳо", "Синфхонаҳои бехатар ва муҳити омӯзиши муосир.", "Ҷамъ шуд", "Ҳадаф", 68, "340K TJS", "500K TJS"],
+      ["Беморхонаҳо", "Дастгирии таҷҳизот ва хизматрасонии аввалияи тиббӣ.", "Ҷамъ шуд", "Ҳадаф", 54, "270K TJS", "500K TJS"],
+      ["Ворид намудани об", "Чоҳҳо, системаҳои обрасонӣ ва нигоҳдории доимӣ.", "Ҷамъ шуд", "Ҳадаф", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["Саҳм", "Сармоягузории исломӣ", "Даромад", "Тақсими иҷтимоӣ", "Фоидаи дарозмуддат"],
     benefits: ["Мутахассисони бонки исломӣ", "Мутобиқат ба шариат", "Ҳисоботи шаффоф", "Таъсири устувор", "Саҳмҳои бехатар"],
@@ -294,7 +324,7 @@ const localizedData = {
       ["Независимый надзор", "Регулярная проверка"],
     ],
     stats: [
-      ["Собрано средств", 1280000, "$"],
+      ["Собрано средств", 1280000, "", "TJS"],
       ["Активных проектов", 3, ""],
       ["Получателей помощи", 18400, ""],
       ["Образовательных программ", 12, ""],
@@ -309,9 +339,9 @@ const localizedData = {
       sourceLabel: "Банковский поток",
     },
     projects: [
-      ["Строительство школ", "Безопасные классы и современная образовательная среда.", "Собрано", "Цель", 68, "$340K", "$500K"],
-      ["Больницы", "Поддержка оборудования и базовой медицинской помощи.", "Собрано", "Цель", 54, "$270K", "$500K"],
-      ["Введение воды", "Колодцы, системы водоснабжения и долгосрочное обслуживание.", "Собрано", "Цель", 76, "$190K", "$250K"],
+      ["Строительство школ", "Безопасные классы и современная образовательная среда.", "Собрано", "Цель", 68, "340K TJS", "500K TJS"],
+      ["Больницы", "Поддержка оборудования и базовой медицинской помощи.", "Собрано", "Цель", 54, "270K TJS", "500K TJS"],
+      ["Введение воды", "Колодцы, системы водоснабжения и долгосрочное обслуживание.", "Собрано", "Цель", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["Вклад", "Исламское инвестирование", "Доход", "Социальное распределение", "Долгосрочная польза"],
     benefits: ["Эксперты исламского банкинга", "Соответствие шариату", "Прозрачная отчетность", "Устойчивый эффект", "Безопасные взносы"],
@@ -336,7 +366,7 @@ const localizedData = {
       ["Independent Oversight", "Regular review and control"],
     ],
     stats: [
-      ["Total Funds Collected", 1280000, "$"],
+      ["Total Funds Collected", 1280000, "", "TJS"],
       ["Active Waqf Projects", 3, ""],
       ["Beneficiaries Supported", 18400, ""],
       ["Educational Programs", 12, ""],
@@ -351,9 +381,9 @@ const localizedData = {
       sourceLabel: "Bank flow",
     },
     projects: [
-      ["School Construction", "Safe classrooms and modern learning environments.", "Collected", "Target", 68, "$340K", "$500K"],
-      ["Hospitals", "Equipment support and essential healthcare access.", "Collected", "Target", 54, "$270K", "$500K"],
-      ["Water Access", "Wells, water systems, and long-term maintenance.", "Collected", "Target", 76, "$190K", "$250K"],
+      ["School Construction", "Safe classrooms and modern learning environments.", "Collected", "Target", 68, "340K TJS", "500K TJS"],
+      ["Hospitals", "Equipment support and essential healthcare access.", "Collected", "Target", 54, "270K TJS", "500K TJS"],
+      ["Water Access", "Wells, water systems, and long-term maintenance.", "Collected", "Target", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["Contribution", "Islamic finance investment", "Profit generation", "Social distribution", "Long-term benefit"],
     benefits: ["Managed by Islamic Banking Experts", "Shariah Compliant", "Transparent Reporting", "Sustainable Impact", "Secure Contributions"],
@@ -378,7 +408,7 @@ const localizedData = {
       ["Mustaqil nazorat", "Doimiy tekshiruv"],
     ],
     stats: [
-      ["Jamlangan mablag'", 1280000, "$"],
+      ["Jamlangan mablag'", 1280000, "", "TJS"],
       ["Faol vaqf loyihalari", 3, ""],
       ["Qo'llab-quvvatlanganlar", 18400, ""],
       ["Ta'lim dasturlari", 12, ""],
@@ -393,9 +423,9 @@ const localizedData = {
       sourceLabel: "Bank oqimi",
     },
     projects: [
-      ["Maktablar qurilishi", "Xavfsiz sinflar va zamonaviy ta'lim muhiti.", "Yig'ildi", "Maqsad", 68, "$340K", "$500K"],
-      ["Shifoxonalar", "Uskunalar va asosiy tibbiy xizmatni qo'llab-quvvatlash.", "Yig'ildi", "Maqsad", 54, "$270K", "$500K"],
-      ["Suv ta'minoti", "Quduqlar, suv tizimlari va uzoq muddatli xizmat.", "Yig'ildi", "Maqsad", 76, "$190K", "$250K"],
+      ["Maktablar qurilishi", "Xavfsiz sinflar va zamonaviy ta'lim muhiti.", "Yig'ildi", "Maqsad", 68, "340K TJS", "500K TJS"],
+      ["Shifoxonalar", "Uskunalar va asosiy tibbiy xizmatni qo'llab-quvvatlash.", "Yig'ildi", "Maqsad", 54, "270K TJS", "500K TJS"],
+      ["Suv ta'minoti", "Quduqlar, suv tizimlari va uzoq muddatli xizmat.", "Yig'ildi", "Maqsad", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["Hissa", "Islomiy investitsiya", "Foyda", "Ijtimoiy taqsimot", "Uzoq muddatli manfaat"],
     benefits: ["Islom banki ekspertlari", "Shariatga muvofiq", "Shaffof hisobot", "Barqaror ta'sir", "Xavfsiz hissalar"],
@@ -420,7 +450,7 @@ const localizedData = {
       ["رقابة مستقلة", "مراجعة منتظمة"],
     ],
     stats: [
-      ["إجمالي الأموال", 1280000, "$"],
+      ["إجمالي الأموال", 1280000, "", "TJS"],
       ["مشاريع الوقف النشطة", 3, ""],
       ["المستفيدون", 18400, ""],
       ["برامج التعليم", 12, ""],
@@ -435,9 +465,9 @@ const localizedData = {
       sourceLabel: "تدفق البنك",
     },
     projects: [
-      ["بناء المدارس", "فصول آمنة وبيئة تعليمية حديثة.", "تم جمعه", "الهدف", 68, "$340K", "$500K"],
-      ["المستشفيات", "دعم المعدات والوصول إلى الرعاية الأساسية.", "تم جمعه", "الهدف", 54, "$270K", "$500K"],
-      ["إدخال المياه", "آبار وأنظمة مياه وصيانة طويلة الأمد.", "تم جمعه", "الهدف", 76, "$190K", "$250K"],
+      ["بناء المدارس", "فصول آمنة وبيئة تعليمية حديثة.", "تم جمعه", "الهدف", 68, "340K TJS", "500K TJS"],
+      ["المستشفيات", "دعم المعدات والوصول إلى الرعاية الأساسية.", "تم جمعه", "الهدف", 54, "270K TJS", "500K TJS"],
+      ["إدخال المياه", "آبار وأنظمة مياه وصيانة طويلة الأمد.", "تم جمعه", "الهدف", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["المساهمة", "استثمار إسلامي", "توليد الربح", "توزيع اجتماعي", "منفعة مستدامة"],
     benefits: ["خبراء مصرفية إسلامية", "متوافق مع الشريعة", "تقارير شفافة", "أثر مستدام", "مساهمات آمنة"],
@@ -462,7 +492,7 @@ const localizedData = {
       ["نظارت مستقل", "بازبینی و کنترل منظم"],
     ],
     stats: [
-      ["کل وجوه جمع آوری شده", 1280000, "$"],
+      ["کل وجوه جمع آوری شده", 1280000, "", "TJS"],
       ["پروژه های فعال وقف", 3, ""],
       ["افراد حمایت شده", 18400, ""],
       ["برنامه های آموزشی", 12, ""],
@@ -477,9 +507,9 @@ const localizedData = {
       sourceLabel: "جریان بانک",
     },
     projects: [
-      ["ساخت مدارس", "کلاس های امن و محیط آموزشی مدرن.", "جمع آوری شده", "هدف", 68, "$340K", "$500K"],
-      ["بیمارستان ها", "حمایت از تجهیزات و دسترسی به خدمات درمانی ضروری.", "جمع آوری شده", "هدف", 54, "$270K", "$500K"],
-      ["آبرسانی", "چاه ها، سیستم های آب و نگهداری بلندمدت.", "جمع آوری شده", "هدف", 76, "$190K", "$250K"],
+      ["ساخت مدارس", "کلاس های امن و محیط آموزشی مدرن.", "جمع آوری شده", "هدف", 68, "340K TJS", "500K TJS"],
+      ["بیمارستان ها", "حمایت از تجهیزات و دسترسی به خدمات درمانی ضروری.", "جمع آوری شده", "هدف", 54, "270K TJS", "500K TJS"],
+      ["آبرسانی", "چاه ها، سیستم های آب و نگهداری بلندمدت.", "جمع آوری شده", "هدف", 76, "190K TJS", "250K TJS"],
     ],
     steps: ["مشارکت", "سرمایه گذاری مالی اسلامی", "تولید سود", "توزیع اجتماعی", "منفعت بلندمدت"],
     benefits: ["مدیریت توسط متخصصان بانکداری اسلامی", "مطابق با شریعت", "گزارش دهی شفاف", "اثر پایدار", "مشارکت امن"],
@@ -545,12 +575,13 @@ function useCounter(target, active) {
   return value;
 }
 
-function CountUp({ value, prefix = "", active }) {
+function CountUp({ value, prefix = "", suffix = "", active }) {
   const count = useCounter(value, active);
   return (
     <span>
       {prefix}
       {count.toLocaleString("en-US")}
+      {suffix ? ` ${suffix}` : ""}
     </span>
   );
 }
@@ -765,7 +796,7 @@ function App() {
 
         <section className="waqf section-shell" id="waqf">
           <div className="waqf-grid">
-            <div className="section-heading left">
+            <div className="section-heading left waqf-intro-card">
               <span className="section-kicker">{t.nav[1]}</span>
               <h2>{t.whatTitle}</h2>
               <p>{t.whatText}</p>
@@ -810,10 +841,10 @@ function App() {
 
           <div className="stats-layout">
             <div className="stats-grid">
-              {data.stats.map(([label, value, prefix]) => (
-                <article className={`stat-card ${prefix ? "stat-card-wide" : ""}`} key={label}>
+              {data.stats.map(([label, value, prefix, suffix]) => (
+                <article className={`stat-card ${prefix || suffix ? "stat-card-wide" : ""}`} key={label}>
                   <span className="stat-value">
-                    <CountUp value={value} prefix={prefix} active={statsVisible} />
+                    <CountUp value={value} prefix={prefix} suffix={suffix} active={statsVisible} />
                   </span>
                   <p>{label}</p>
                 </article>
@@ -833,7 +864,7 @@ function App() {
                   </div>
                   <h3>{data.bankFlow.title}</h3>
                   <div className="bank-flow-amount">
-                    <CountUp value={data.bankFlow.amount} prefix="$" active={statsVisible} />
+                    <CountUp value={data.bankFlow.amount} suffix="TJS" active={statsVisible} />
                   </div>
                   <p>{data.bankFlow.note}</p>
                   <div className="bank-flow-meter" aria-label={`${bankFlowProgress}%`}>
@@ -841,7 +872,7 @@ function App() {
                   </div>
                   <div className="bank-flow-target">
                     <span>{data.bankFlow.targetLabel}</span>
-                    <strong>${data.bankFlow.target.toLocaleString("en-US")}</strong>
+                    <strong>{data.bankFlow.target.toLocaleString("en-US")} TJS</strong>
                   </div>
                 </div>
               </article>
@@ -919,6 +950,25 @@ function App() {
           </div>
         </section>
 
+        <section className="final-cta section-shell">
+          <div className="cta-panel">
+            <div>
+              <span className="section-kicker">Waqf</span>
+              <h2>{t.finalTitle}</h2>
+              <p>{t.finalText}</p>
+            </div>
+            <div className="cta-actions">
+              <a className="primary-button" href="#projects">
+                {t.start}
+                <ArrowRight size={18} />
+              </a>
+              <a className="secondary-button light" href="mailto:info@waqf.foundation">
+                {t.contact}
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section className="benefits section-shell">
           <div className="section-heading">
             <span className="section-kicker">Why</span>
@@ -935,6 +985,27 @@ function App() {
                 </article>
               );
             })}
+          </div>
+        </section>
+
+        <section className="finance-banner" aria-labelledby="finance-banner-title">
+          <video
+            className="finance-banner-video"
+            src="/assets/promo_bank.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-hidden="true"
+          />
+          <div className="finance-banner-content">
+            <span className="section-kicker">{t.financeKicker}</span>
+            <h2 id="finance-banner-title">{t.financeTitle}</h2>
+            <p>{t.financeText}</p>
+            <a className="primary-button" href="#projects">
+              {t.financeCta}
+              <ArrowRight size={18} />
+            </a>
           </div>
         </section>
 
@@ -978,25 +1049,6 @@ function App() {
                 </div>
               </article>
             ))}
-          </div>
-        </section>
-
-        <section className="final-cta section-shell">
-          <div className="cta-panel">
-            <div>
-              <span className="section-kicker">Waqf</span>
-              <h2>{t.finalTitle}</h2>
-              <p>{t.finalText}</p>
-            </div>
-            <div className="cta-actions">
-              <a className="primary-button" href="#projects">
-                {t.start}
-                <ArrowRight size={18} />
-              </a>
-              <a className="secondary-button light" href="mailto:info@waqf.foundation">
-                {t.contact}
-              </a>
-            </div>
           </div>
         </section>
       </main>
